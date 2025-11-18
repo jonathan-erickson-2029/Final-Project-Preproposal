@@ -2,12 +2,12 @@
 
 ## What idea(s) do you have for your final project?
 
-TODO
+Create street dice video game to play against a computer
 
 ## If you plan to collaborate with one or two classmates, what are their names?
 
-TODO
+N/A
 
 ## Do you have any questions of your own?
 
-TODO
+Is py.games the best for animating a dice game?
